@@ -1,0 +1,10 @@
+name: ara3737
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Leap Years & Year Length Clock & Angle Calculator — works clock math for leap-year cycles: decimal hour, hour- and minute-hand angles and the UTC hour from your own offset (no live clock) (ARA 3737, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3737:
+    main: src/main.cr
